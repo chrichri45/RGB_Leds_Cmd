@@ -5,9 +5,9 @@
 
 
 #include <WiFi.h>
-#include <AsyncTCP.h>
-#include <ESPAsyncWebServer.h>
-#include <Adafruit_NeoPixel.h>
+#include <AsyncTCP.h>            // ESP Async WebServer
+#include <ESPAsyncWebServer.h>   // librairie ESP32Async
+#include <Adafruit_NeoPixel.h>   // librairie Adafruit_NeoPixel
 
 
 #define PIN            2                 // Définir le numéro de broche pour la connexion du ruban de Leds
